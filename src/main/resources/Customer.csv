@@ -1,0 +1,11 @@
+id,name,ordername,price,billing_date,city,state
+1,Rahul Sharma,Smartphone,25000,2025-08-15,Mumbai,Maharashtra
+2,Ananya Singh,Laptop,55000,2025-08-16,Delhi,Delhi
+3,Vikram Patel,Headphones,3000,2025-08-17,Ahmedabad,Gujarat
+4,Preeti Verma,Smartwatch,8000,2025-08-18,Bangalore,Karnataka
+5,Rohan Mehta,Tablet,20000,2025-08-19,Chennai,Tamil Nadu
+6,Sneha Gupta,Camera,45000,2025-08-20,Kolkata,West Bengal
+7,Amit Roy,Printer,12000,2025-08-21,Pune,Maharashtra
+8,Neha Reddy,Air Conditioner,35000,2025-08-22,Hyderabad,Telangana
+9,Arjun Desai,Television,40000,2025-08-23,Surat,Gujarat
+10,Megha Joshi,Refrigerator,30000,2025-08-24,Jaipur,Rajasthan
